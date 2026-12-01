@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤 SkyCast</h1>
+            <p>Your Personal Weather Forecast</p>
+        </header>
+
+        <form id="searchForm" class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                value="Bhopal"
+                required
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message"></p>
+
+        <section class="weather-card">
+
+            <div class="location">
+                <h2 id="city">Bhopal</h2>
+                <p id="date">Loading date...</p>
+            </div>
+
+            <div class="current-weather">
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+                <div>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="description">Loading weather...</p>
+                    <p id="feelsLike">Feels like --°C</p>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <p>Max Temp</p>
+                    <h3 id="maxTemp">--°C</h3>
+                </div>
+
+                <div class="detail">
+                    <span>❄️</span>
+                    <p>Min Temp</p>
+                    <h3 id="minTemp">--°C</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+            <h2>7-Day Weather Forecast</h2>
+            <div id="forecast" class="forecast-grid">
+                <p>Loading forecast...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather data provided by
+                <a href="https://open-meteo.com/" target="_blank">
+                    Open-Meteo
+                </a>
+            </p>
+            <p>© 2026 SkyCast | Weather Forecast Website</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
